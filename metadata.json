@@ -1,0 +1,6 @@
+{
+  "name": "Buku Tamu Digital Klinik Muhammadiyah Ende",
+  "description": "Sistem Manajemen Buku Tamu Digital, Registrasi Pengunjung, Verifikasi Wajah, dan Check-in/Check-out Klinik Utama Rawat Inap Muhammadiyah Ende.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
